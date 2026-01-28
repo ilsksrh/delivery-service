@@ -1,6 +1,9 @@
 package org.example.dto;
 
+import java.math.BigDecimal;
+
 public record DeliveryRequest(
-        Long productId,
+        String nameDto,
+        BigDecimal priceDto,
         String address
 ) {}
